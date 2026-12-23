@@ -1,0 +1,6 @@
+{
+  "name": "روزنگار",
+  "description": "مدیریت کارهای روزانه کاملاً آفلاین با تقویم شمسی، یادآوری هوشمند، پایان روز و ویجت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

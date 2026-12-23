@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">روزنگار</string>
+    <string name="widget_description">نمایش تاریخ شمسی و کارهای امروز همراه با تیک سریع</string>
+    <string name="quick_add_title">ثبت سریع کار</string>
+</resources>
